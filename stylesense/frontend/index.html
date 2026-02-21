@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>StyleSense - AI Fashion Stylist</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>StyleSense - AI Fashion Stylist</h1>
+
+<div class="card">
+    <h2>Get Outfit Recommendation</h2>
+    <input id="gender" placeholder="Gender (e.g. woman, man, non-binary)">
+    <input id="occasion" placeholder="Occasion (e.g. job interview, date night)">
+    <input id="budget" placeholder="Budget (e.g. affordable, mid-range, luxury)">
+    <input id="style" placeholder="Style (e.g. minimal, streetwear, classic)">
+    <input id="colors" placeholder="Preferred Colors (e.g. navy, white, earth tones)">
+    <button onclick="getRecommendation()">Recommend</button>
+</div>
+
+<div class="card">
+    <h2>Analyze Outfit Image</h2>
+    <input type="file" id="imageFile" accept="image/*">
+    <button onclick="analyzeImage()">Analyze</button>
+</div>
+
+<div id="loading" class="loading" style="display: none;">Loading…</div>
+<pre id="output"></pre>
+
+<script src="script.js"></script>
+</body>
+</html>
